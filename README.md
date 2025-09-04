@@ -11,7 +11,7 @@
 We can create a files list as:
 
 ```{bash}
-DIR_OUT="analysis/001_ldsc/"
+DIR_OUT="ldsc/"
 mkdir -p "$DIR_OUT"
 
 # directories for GWAS data
